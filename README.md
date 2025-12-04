@@ -493,7 +493,7 @@ by Kaavya Tatavarty, Maxwell Johnson, and Boris Rubinsky.
 
 ## Acknowledgments
 
- Special thanks to the University of California, Berkeley for the support provided during the development of this project and my mentor Maxwell Johnson and Professor Boris Rubinsky.
+This project would not have been possible without the incredible work of Kaavya Tatavarty. Special thanks to the University of California, Berkeley and the University of California, San Francisco for the support provided during the development of this project. This project was funded by the 2024 UC Berkeley Big Ideas Finalist Award recieved by Maxwell Johnson for "The MEGAN Protocol", and was done prior to the 2024-2025 UC Berkeley "The MEGAN Protocol" Masters in Engineering Capstone Thesis.
 
 ---
 
